@@ -62,7 +62,7 @@ jobs:
 
       # upload coverage report
       - name: Upload coverage
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v7
 
   test:
     runs-on: ${{ matrix.os }}
